@@ -1,0 +1,71 @@
+.force-link {
+  stroke: var(--line-strong);
+  stroke-opacity: 0.45;
+  stroke-width: 1;
+}
+
+.force-node-group {
+  cursor: grab;
+}
+
+.force-node-group:active {
+  cursor: grabbing;
+}
+
+.force-node-group.is-center .force-node {
+  stroke: var(--accent-strong);
+  stroke-width: 3;
+}
+
+.force-node {
+  stroke: #ffffff;
+  stroke-width: 1.2;
+  cursor: pointer;
+  transition: stroke-width 160ms ease, opacity 160ms ease;
+}
+
+.force-node.phase-foundation {
+  fill: var(--muted);
+}
+
+.force-node.phase-boom {
+  fill: var(--warm);
+}
+
+.force-node.phase-agentic {
+  fill: var(--accent);
+}
+
+.force-node:hover,
+.force-node-group.is-selected .force-node {
+  stroke: var(--warm);
+  stroke-width: 3;
+}
+
+.force-node-label {
+  fill: var(--muted-strong);
+  font-size: var(--fs-300);
+  font-weight: var(--font-weight-semibold);
+  paint-order: stroke;
+  pointer-events: none;
+  stroke: rgba(255, 255, 255, 0.92);
+  stroke-width: 1.5px;
+}
+
+.force-node-sublabel {
+  fill: var(--muted);
+  font-size: var(--fs-200);
+  paint-order: stroke;
+  pointer-events: none;
+  stroke: rgba(255, 255, 255, 0.9);
+  stroke-width: 1.2px;
+}
+
+.force-canvas,
+.butterfly-canvas {
+  cursor: move;
+}
+
+.is-hidden {
+  display: none;
+}

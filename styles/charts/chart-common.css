@@ -1,0 +1,147 @@
+.chart-canvas {
+  display: block;
+  padding: var(--space-2);
+  min-height: 300px;
+  overflow: hidden;
+}
+
+.chart-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.chart-toolbar-wrap {
+  flex-wrap: wrap;
+}
+
+.chart-control {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--muted);
+  font-size: var(--fs-300);
+}
+
+.chart-range,
+.chart-select,
+.chart-input,
+.chart-number {
+  min-height: 30px;
+  border: 1px solid #d4cfc4;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #2c2c2c;
+  font-size: 0.78rem;
+  padding: 5px 10px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Noto Sans SC', sans-serif;
+  transition: all 0.2s ease;
+}
+
+.chart-range {
+  width: 220px;
+  accent-color: #176b87;
+}
+
+.chart-select {
+  min-width: 190px;
+  cursor: pointer;
+}
+
+.chart-input {
+  min-width: 200px;
+}
+
+.chart-number {
+  width: 78px;
+}
+
+.chart-range:hover,
+.chart-select:hover,
+.chart-input:hover {
+  border-color: #aeb8c8;
+}
+
+.chart-button {
+  min-height: 30px;
+  border: 1px solid #d4cfc4;
+  border-radius: 4px;
+  background: #f0f5f8;
+  color: #2d5265;
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  transition: all 0.2s ease;
+}
+
+.chart-button:hover {
+  border-color: #176b87;
+  background-image: linear-gradient(90deg, #176b87, #0f4c5c);
+  color: #ffffff;
+}
+
+.year-badge {
+  min-width: 44px;
+  border-radius: 4px;
+  background: #2d5265;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 6px 10px;
+  text-align: center;
+}
+
+.chart-stat {
+  color: #2c2c2c;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.chart-detail {
+  border: 1px solid #e8e6e0;
+  border-radius: 4px;
+  background: #f8f8f6;
+  padding: 12px;
+  color: #555555;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.chart-detail strong {
+  color: #2c2c2c;
+  font-weight: 600;
+}
+
+.chart-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .chart-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .chart-control,
+  .chart-range,
+  .chart-select,
+  .chart-input,
+  .chart-number,
+  .chart-button {
+    width: 100%;
+    min-width: 0;
+  }
+}

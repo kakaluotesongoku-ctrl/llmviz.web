@@ -1,0 +1,76 @@
+.butterfly-network-link {
+  stroke: var(--line);
+  stroke-width: 1.1;
+  stroke-opacity: 0.55;
+}
+
+.butterfly-network-link.is-path {
+  stroke: var(--warm);
+  stroke-width: 2.4;
+  stroke-opacity: 1;
+}
+
+.butterfly-network-node-group {
+  cursor: grab;
+}
+
+.butterfly-network-node-group:active {
+  cursor: grabbing;
+}
+
+.butterfly-network-node {
+  stroke: #ffffff;
+  stroke-width: 1.2;
+  cursor: pointer;
+}
+
+.butterfly-network-node-group.phase-foundation .butterfly-network-node {
+  fill: var(--muted);
+}
+
+.butterfly-network-node-group.phase-boom .butterfly-network-node {
+  fill: var(--warm);
+}
+
+.butterfly-network-node-group.phase-agentic .butterfly-network-node {
+  fill: var(--accent);
+}
+
+.butterfly-network-node-group.is-center .butterfly-network-node {
+  fill: var(--muted-strong);
+  stroke: var(--warm);
+  stroke-width: 2;
+}
+
+.butterfly-network-node-group.is-target .butterfly-network-node {
+  fill: var(--accent-strong);
+  stroke: var(--accent);
+  stroke-width: 1.8;
+}
+
+.butterfly-network-node-group.is-path .butterfly-network-node {
+  filter: drop-shadow(0 4px 12px rgba(15, 76, 92, 0.12));
+}
+
+.butterfly-network-label {
+  fill: var(--muted-strong);
+  font-size: var(--fs-300);
+  font-weight: var(--font-weight-semibold);
+  paint-order: stroke;
+  pointer-events: none;
+  stroke: rgba(255, 255, 255, 0.9);
+  stroke-width: 1.5px;
+}
+
+.butterfly-network-sublabel {
+  fill: var(--muted);
+  font-size: var(--fs-200);
+  paint-order: stroke;
+  pointer-events: none;
+  stroke: rgba(255, 255, 255, 0.9);
+  stroke-width: 1.2px;
+}
+
+.butterfly-network-node-group.is-path .butterfly-network-label {
+  fill: var(--warm);
+}

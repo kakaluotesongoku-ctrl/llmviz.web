@@ -1,0 +1,58 @@
+.map-institution-link {
+  stroke: var(--muted);
+  stroke-linecap: round;
+  stroke-opacity: 0.22;
+  transition: stroke-opacity 160ms ease, stroke 160ms ease;
+}
+
+.map-institution-link.is-active {
+  stroke: var(--warm);
+  stroke-opacity: 0.72;
+}
+
+.world-land {
+  fill: var(--surface-soft);
+  stroke: var(--line);
+  stroke-width: 0.8;
+}
+
+.map-canvas {
+  cursor: move;
+}
+
+.map-viewport {
+  transform-origin: 0 0;
+}
+
+.map-point {
+  fill-opacity: 0.88;
+  stroke: #ffffff;
+  stroke-width: 0.8;
+  cursor: pointer;
+  transition: fill-opacity 160ms ease, stroke-width 160ms ease;
+}
+
+.map-point:hover,
+.map-point.is-selected {
+  fill-opacity: 1;
+  stroke: var(--accent-strong);
+  stroke-width: 2;
+}
+
+.map-label {
+  fill: var(--muted-strong);
+  font-size: var(--fs-300);
+  font-weight: var(--font-weight-semibold);
+  paint-order: stroke;
+  pointer-events: none;
+  stroke: rgba(255, 255, 255, 0.9);
+  stroke-width: 1.5px;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  margin-right: 6px;
+}
